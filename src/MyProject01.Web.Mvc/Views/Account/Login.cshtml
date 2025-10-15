@@ -1,0 +1,30 @@
+﻿@using Abp.Authorization.Users
+@model MyProject01.Web.Models.Account.LoginFormViewModel
+@{
+    ViewBag.Title = L("LogIn");
+}
+
+<h4 class="text-center">@L("LogIn")</h4>
+
+@using (Html.BeginForm(null, null, FormMethod.Post,
+    new { id = "LoginForm", action = Url.Content("~/Account/LoginPlain") }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-group">
+        <label for="UsernameOrEmailAddress">Tên đăng nhập hoặc email</label>
+        <input id="UsernameOrEmailAddress" name="UsernameOrEmailAddress" class="form-control" required />
+    </div>
+
+    <div class="form-group">
+        <label for="Password">Mật khẩu</label>
+        <input id="Password" name="Password" type="password" class="form-control" required />
+    </div>
+
+    <div class="form-group form-check">
+        <input id="RememberMe" type="checkbox" name="RememberMe" value="true" class="form-check-input" />
+        <label class="form-check-label" for="RememberMe">Ghi nhớ</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Đăng nhập</button>
+}

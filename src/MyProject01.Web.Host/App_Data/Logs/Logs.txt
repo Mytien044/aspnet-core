@@ -1,0 +1,127 @@
+DEBUG 2025-10-15 11:43:20,846 [1    ] Abp.Modules.AbpModuleManager             - Loading Abp modules...
+DEBUG 2025-10-15 11:43:21,411 [1    ] Abp.Modules.AbpModuleManager             - Found 15 ABP modules in total.
+DEBUG 2025-10-15 11:43:21,448 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.Web.Host.Startup.MyProject01WebHostModule, MyProject01.Web.Host, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,451 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01WebCoreModule, MyProject01.Web.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,451 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01ApplicationModule, MyProject01.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,452 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01CoreModule, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,452 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCoreModule, Abp.ZeroCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,453 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCommonModule, Abp.Zero.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,453 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AbpKernelModule, Abp, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,454 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AutoMapper.AbpAutoMapperModule, Abp.AutoMapper, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,455 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.EntityFrameworkCore.MyProject01EntityFrameworkModule, MyProject01.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,456 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.EntityFrameworkCore.AbpZeroCoreEntityFrameworkCoreModule, Abp.ZeroCore.EntityFrameworkCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,456 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule, Abp.EntityFrameworkCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,457 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFramework.AbpEntityFrameworkCommonModule, Abp.EntityFramework.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,457 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.AbpAspNetCoreModule, Abp.AspNetCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,457 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Web.AbpWebCommonModule, Abp.Web.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,458 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule, Abp.AspNetCore.SignalR, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:21,460 [1    ] Abp.Modules.AbpModuleManager             - 15 modules loaded.
+DEBUG 2025-10-15 11:43:21,618 [1    ] o.Configuration.LanguageManagementConfig - Converted Abp (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 11:43:21,618 [1    ] o.Configuration.LanguageManagementConfig - Converted AbpZero (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 11:43:21,618 [1    ] o.Configuration.LanguageManagementConfig - Converted MyProject01 (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 11:43:21,618 [1    ] o.Configuration.LanguageManagementConfig - Converted AbpWeb (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 11:43:22,432 [1    ] ameworkCore.AbpEntityFrameworkCoreModule - Registering DbContext: MyProject01DbContext, MyProject01.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:22,750 [1    ] Abp.Localization.LocalizationManager     - Initializing 4 localization sources.
+DEBUG 2025-10-15 11:43:22,810 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: Abp
+DEBUG 2025-10-15 11:43:22,829 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpZero
+DEBUG 2025-10-15 11:43:22,843 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: MyProject01
+DEBUG 2025-10-15 11:43:22,851 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpWeb
+DEBUG 2025-10-15 11:43:22,861 [1    ] Abp.BackgroundJobs.BackgroundJobManager  - Start background worker: Abp.BackgroundJobs.BackgroundJobManager
+DEBUG 2025-10-15 11:43:22,873 [1    ] , Culture=neutral, PublicKeyToken=null]] - Start background worker: Abp.Authorization.Users.UserTokenExpirationWorker`2[[MyProject01.MultiTenancy.Tenant, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MyProject01.Authorization.Users.User, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+DEBUG 2025-10-15 11:43:22,898 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - Found 7 classes define auto mapping attributes
+DEBUG 2025-10-15 11:43:22,898 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Users.Dto.CreateUserDto
+DEBUG 2025-10-15 11:43:22,906 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Users.Dto.UserDto
+DEBUG 2025-10-15 11:43:22,908 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Sessions.Dto.TenantLoginInfoDto
+DEBUG 2025-10-15 11:43:22,908 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Sessions.Dto.UserLoginInfoDto
+DEBUG 2025-10-15 11:43:22,908 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Roles.Dto.PermissionDto
+DEBUG 2025-10-15 11:43:22,908 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.MultiTenancy.Dto.CreateTenantDto
+DEBUG 2025-10-15 11:43:22,908 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.MultiTenancy.Dto.TenantDto
+ERROR 2025-10-15 11:43:35,490 [1    ] .EntityFrameworkCore.Database.Connection - An error occurred using the connection to database 'MyProáject01Db' on server 'localhost'.
+ERROR 2025-10-15 11:43:35,490 [12   ] .EntityFrameworkCore.Database.Connection - An error occurred using the connection to database 'MyProáject01Db' on server 'localhost'.
+DEBUG 2025-10-15 11:43:55,961 [1    ] Abp.Modules.AbpModuleManager             - Loading Abp modules...
+DEBUG 2025-10-15 11:43:56,092 [1    ] Abp.Modules.AbpModuleManager             - Found 15 ABP modules in total.
+DEBUG 2025-10-15 11:43:56,117 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.Web.Host.Startup.MyProject01WebHostModule, MyProject01.Web.Host, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,119 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01WebCoreModule, MyProject01.Web.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,120 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01ApplicationModule, MyProject01.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,120 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01CoreModule, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,120 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCoreModule, Abp.ZeroCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,121 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCommonModule, Abp.Zero.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,121 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AbpKernelModule, Abp, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,122 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AutoMapper.AbpAutoMapperModule, Abp.AutoMapper, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,123 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.EntityFrameworkCore.MyProject01EntityFrameworkModule, MyProject01.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,123 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.EntityFrameworkCore.AbpZeroCoreEntityFrameworkCoreModule, Abp.ZeroCore.EntityFrameworkCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,124 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule, Abp.EntityFrameworkCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,124 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFramework.AbpEntityFrameworkCommonModule, Abp.EntityFramework.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,124 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.AbpAspNetCoreModule, Abp.AspNetCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,124 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Web.AbpWebCommonModule, Abp.Web.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,125 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule, Abp.AspNetCore.SignalR, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:56,126 [1    ] Abp.Modules.AbpModuleManager             - 15 modules loaded.
+DEBUG 2025-10-15 11:43:56,255 [1    ] o.Configuration.LanguageManagementConfig - Converted Abp (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 11:43:56,255 [1    ] o.Configuration.LanguageManagementConfig - Converted AbpZero (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 11:43:56,255 [1    ] o.Configuration.LanguageManagementConfig - Converted MyProject01 (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 11:43:56,255 [1    ] o.Configuration.LanguageManagementConfig - Converted AbpWeb (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 11:43:56,934 [1    ] ameworkCore.AbpEntityFrameworkCoreModule - Registering DbContext: MyProject01DbContext, MyProject01.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 11:43:57,295 [1    ] Abp.Localization.LocalizationManager     - Initializing 4 localization sources.
+DEBUG 2025-10-15 11:43:57,363 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: Abp
+DEBUG 2025-10-15 11:43:57,379 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpZero
+DEBUG 2025-10-15 11:43:57,391 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: MyProject01
+DEBUG 2025-10-15 11:43:57,398 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpWeb
+DEBUG 2025-10-15 11:43:57,408 [1    ] Abp.BackgroundJobs.BackgroundJobManager  - Start background worker: Abp.BackgroundJobs.BackgroundJobManager
+DEBUG 2025-10-15 11:43:57,418 [1    ] , Culture=neutral, PublicKeyToken=null]] - Start background worker: Abp.Authorization.Users.UserTokenExpirationWorker`2[[MyProject01.MultiTenancy.Tenant, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MyProject01.Authorization.Users.User, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+DEBUG 2025-10-15 11:43:57,445 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - Found 7 classes define auto mapping attributes
+DEBUG 2025-10-15 11:43:57,445 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Users.Dto.CreateUserDto
+DEBUG 2025-10-15 11:43:57,449 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Users.Dto.UserDto
+DEBUG 2025-10-15 11:43:57,450 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Sessions.Dto.TenantLoginInfoDto
+DEBUG 2025-10-15 11:43:57,450 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Sessions.Dto.UserLoginInfoDto
+DEBUG 2025-10-15 11:43:57,450 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Roles.Dto.PermissionDto
+DEBUG 2025-10-15 11:43:57,450 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.MultiTenancy.Dto.CreateTenantDto
+DEBUG 2025-10-15 11:43:57,451 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.MultiTenancy.Dto.TenantDto
+ERROR 2025-10-15 11:44:10,241 [11   ] .EntityFrameworkCore.Database.Connection - An error occurred using the connection to database 'MyProáject01Db' on server 'localhost'.
+ERROR 2025-10-15 11:44:10,242 [1    ] .EntityFrameworkCore.Database.Connection - An error occurred using the connection to database 'MyProáject01Db' on server 'localhost'.
+DEBUG 2025-10-15 12:05:24,493 [1    ] Abp.Modules.AbpModuleManager             - Loading Abp modules...
+DEBUG 2025-10-15 12:05:24,695 [1    ] Abp.Modules.AbpModuleManager             - Found 15 ABP modules in total.
+DEBUG 2025-10-15 12:05:24,716 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.Web.Host.Startup.MyProject01WebHostModule, MyProject01.Web.Host, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,718 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01WebCoreModule, MyProject01.Web.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,718 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01ApplicationModule, MyProject01.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,719 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.MyProject01CoreModule, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,719 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCoreModule, Abp.ZeroCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,719 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.AbpZeroCommonModule, Abp.Zero.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,719 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AbpKernelModule, Abp, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,720 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AutoMapper.AbpAutoMapperModule, Abp.AutoMapper, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,721 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: MyProject01.EntityFrameworkCore.MyProject01EntityFrameworkModule, MyProject01.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,721 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Zero.EntityFrameworkCore.AbpZeroCoreEntityFrameworkCoreModule, Abp.ZeroCore.EntityFrameworkCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,721 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFrameworkCore.AbpEntityFrameworkCoreModule, Abp.EntityFrameworkCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,722 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.EntityFramework.AbpEntityFrameworkCommonModule, Abp.EntityFramework.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,722 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.AbpAspNetCoreModule, Abp.AspNetCore, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,723 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.Web.AbpWebCommonModule, Abp.Web.Common, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,723 [1    ] Abp.Modules.AbpModuleManager             - Loaded module: Abp.AspNetCore.SignalR.AbpAspNetCoreSignalRModule, Abp.AspNetCore.SignalR, Version=9.4.1.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:24,725 [1    ] Abp.Modules.AbpModuleManager             - 15 modules loaded.
+DEBUG 2025-10-15 12:05:24,924 [1    ] o.Configuration.LanguageManagementConfig - Converted Abp (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 12:05:24,925 [1    ] o.Configuration.LanguageManagementConfig - Converted AbpZero (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 12:05:24,925 [1    ] o.Configuration.LanguageManagementConfig - Converted MyProject01 (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 12:05:24,925 [1    ] o.Configuration.LanguageManagementConfig - Converted AbpWeb (Abp.Localization.Dictionaries.DictionaryBasedLocalizationSource) to MultiTenantLocalizationSource
+DEBUG 2025-10-15 12:05:25,651 [1    ] ameworkCore.AbpEntityFrameworkCoreModule - Registering DbContext: MyProject01DbContext, MyProject01.EntityFrameworkCore, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+DEBUG 2025-10-15 12:05:25,966 [1    ] Abp.Localization.LocalizationManager     - Initializing 4 localization sources.
+DEBUG 2025-10-15 12:05:26,031 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: Abp
+DEBUG 2025-10-15 12:05:26,048 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpZero
+DEBUG 2025-10-15 12:05:26,063 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: MyProject01
+DEBUG 2025-10-15 12:05:26,070 [1    ] Abp.Localization.LocalizationManager     - Initialized localization source: AbpWeb
+DEBUG 2025-10-15 12:05:26,079 [1    ] Abp.BackgroundJobs.BackgroundJobManager  - Start background worker: Abp.BackgroundJobs.BackgroundJobManager
+DEBUG 2025-10-15 12:05:26,091 [1    ] , Culture=neutral, PublicKeyToken=null]] - Start background worker: Abp.Authorization.Users.UserTokenExpirationWorker`2[[MyProject01.MultiTenancy.Tenant, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MyProject01.Authorization.Users.User, MyProject01.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+DEBUG 2025-10-15 12:05:26,557 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - Found 7 classes define auto mapping attributes
+DEBUG 2025-10-15 12:05:26,557 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Users.Dto.CreateUserDto
+DEBUG 2025-10-15 12:05:26,562 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Users.Dto.UserDto
+DEBUG 2025-10-15 12:05:26,563 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Sessions.Dto.TenantLoginInfoDto
+DEBUG 2025-10-15 12:05:26,563 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Sessions.Dto.UserLoginInfoDto
+DEBUG 2025-10-15 12:05:26,564 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.Roles.Dto.PermissionDto
+DEBUG 2025-10-15 12:05:26,564 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.MultiTenancy.Dto.CreateTenantDto
+DEBUG 2025-10-15 12:05:26,564 [1    ] Abp.AutoMapper.AbpAutoMapperModule       - MyProject01.MultiTenancy.Dto.TenantDto
+ERROR 2025-10-15 12:05:29,628 [1    ] Microsoft.EntityFrameworkCore.Query      - An exception occurred while iterating over the results of a query for context type 'MyProject01DbContext'.
+System.InvalidOperationException: The configured execution strategy 'SqlServerRetryingExecutionStrategy' does not support user-initiated transactions. Use the execution strategy returned by 'DbContext.Database.CreateExecutionStrategy()' to execute all the operations in the transaction as a retriable unit.
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.OnFirstExecution()
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidOperationException: The configured execution strategy 'SqlServerRetryingExecutionStrategy' does not support user-initiated transactions. Use the execution strategy returned by 'DbContext.Database.CreateExecutionStrategy()' to execute all the operations in the transaction as a retriable unit.
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.OnFirstExecution()
+   at Microsoft.EntityFrameworkCore.Storage.ExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
